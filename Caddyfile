@@ -1,0 +1,11 @@
+otiosumax.ru {
+    handle_path /api/* {
+        reverse_proxy backend:3000 {
+            flush_interval -1
+        }
+    }
+
+    handle {
+        reverse_proxy frontend:80
+    }
+}
