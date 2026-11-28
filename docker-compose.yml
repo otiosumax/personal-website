@@ -11,11 +11,11 @@ services:
       - caddy_data:/data        # сертификаты, обязательно сохранять
       - caddy_config:/config
     depends_on:
-      - frontend
+      - frontend-old
       - backend
 
-  frontend:
-    build: ./frontend
+  frontend-old:
+    build: ./frontend-old
     restart: unless-stopped
   # ports не публикуем: доступ только через Caddy
 
