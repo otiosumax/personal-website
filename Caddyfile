@@ -5,6 +5,10 @@ otiosumax.ru {
         }
     }
 
+    handle_path /new/* {
+        reverse_proxy frontend:81
+    }
+
     handle {
         reverse_proxy frontend-old:80
     }

@@ -19,6 +19,10 @@ services:
     restart: unless-stopped
   # ports не публикуем: доступ только через Caddy
 
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+
   backend:
     build: ./backend
     restart: unless-stopped
