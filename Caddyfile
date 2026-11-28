@@ -5,16 +5,11 @@ otiosumax.ru {
         }
     }
 
-    handle_path /new/* {
-        reverse_proxy frontend:81
-    }
-
     handle {
         reverse_proxy frontend-old:80
     }
 }
 
-# api.otiosumax.ru {
-#     handle {
-#     reverse_proxy backend:3000
-# }
+test.otiosumax.ru {
+    reverse_proxy frontend:81
+}
