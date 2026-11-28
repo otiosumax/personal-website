@@ -10,6 +10,22 @@ otiosumax.ru {
     }
 }
 
+www.otiosumax.ru {
+    handle {
+        reverse_proxy frontend-old:80
+    }
+}
+
 test.otiosumax.ru {
-    reverse_proxy frontend:80
+    handle {
+        reverse_proxy frontend:80
+    }
+}
+
+api.otiosumax.ru {
+    handle {
+        reverse_proxy backend:3000 {
+            flush_interval -1
+        }
+    }
 }
