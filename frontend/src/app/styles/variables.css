@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light;
+
+  /* Основная палитра */
+  --color-bg: #eccea8;
+  --color-accent: #ff9808;
+  --color-fg: #494848;
+
+  /* Производные оттенки для поверхностей и акцентов */
+  --color-surface: #f4e0bd;
+  --color-surface-strong: #dfc094;
+  --color-ink-strong: #3a3939;
+  --color-backdrop: rgb(58 57 57 / 82%);
+
+  --font-display: 'Unbounded', 'Arial Black', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  --border-sm: 2px solid var(--color-fg);
+  --border-md: 3px solid var(--color-fg);
+  --border-lg: 4px solid var(--color-fg);
+
+  --shadow-sm: 3px 3px 0 var(--color-fg);
+  --shadow-md: 6px 6px 0 var(--color-fg);
+  --shadow-lg: 10px 10px 0 var(--color-fg);
+
+  --content-width: 1240px;
+  --wide-width: 1440px;
+  --gutter: clamp(1rem, 3vw, 2rem);
+
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --speed-fast: 140ms;
+  --speed-base: 220ms;
+}
