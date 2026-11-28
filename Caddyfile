@@ -11,5 +11,5 @@ otiosumax.ru {
 }
 
 test.otiosumax.ru {
-    reverse_proxy frontend:81
+    reverse_proxy frontend:80
 }
