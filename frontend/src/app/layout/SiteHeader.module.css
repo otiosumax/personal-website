@@ -1,0 +1,141 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  border-bottom: var(--border-md);
+  background: var(--color-bg);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 76px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  flex-shrink: 0;
+  padding-block: 0.65rem;
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 750;
+  line-height: 1;
+  letter-spacing: -0.055em;
+  text-transform: lowercase;
+}
+
+.brandTag {
+  font-size: 0.54rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.nav {
+  display: flex;
+  align-self: center;
+  border: var(--border-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.55rem 0.85rem;
+  border-right: var(--border-sm);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  line-height: 1;
+  text-transform: uppercase;
+  transition:
+    background-color var(--speed-fast) var(--ease-out),
+    color var(--speed-fast) var(--ease-out);
+}
+
+.navLink:last-child {
+  border-right: 0;
+}
+
+.navLink:hover {
+  background: var(--color-surface-strong);
+}
+
+.navLinkActive {
+  background: var(--color-accent);
+  color: var(--color-ink-strong);
+}
+
+.navLinkActive:hover {
+  background: var(--color-accent);
+}
+
+.navNumber {
+  color: var(--color-fg);
+  font-size: 0.5rem;
+  font-weight: 500;
+  opacity: 0.6;
+}
+
+.navLinkActive .navNumber {
+  color: var(--color-ink-strong);
+  opacity: 0.7;
+}
+
+@media (max-width: 860px) {
+  .inner {
+    min-height: 68px;
+    gap: 1rem;
+  }
+
+  .brandTag {
+    display: none;
+  }
+
+  .navNumber {
+    display: none;
+  }
+
+  .navLink {
+    padding: 0.55rem 0.7rem;
+    font-size: 0.62rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .inner {
+    gap: 0.75rem;
+  }
+
+  .brandName {
+    font-size: 1.05rem;
+  }
+
+  .navLink {
+    padding: 0.52rem 0.5rem;
+    font-size: 0.58rem;
+    letter-spacing: 0.04em;
+  }
+}
+
+@media (max-width: 380px) {
+  .brandName {
+    font-size: 0.95rem;
+  }
+
+  .navLink {
+    padding-inline: 0.42rem;
+    font-size: 0.54rem;
+  }
+}
